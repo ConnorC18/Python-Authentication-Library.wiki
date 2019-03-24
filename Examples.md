@@ -1,5 +1,7 @@
 # Python Authentication Library Examples
-
+## Contents
++ [Functions](https://github.com/ConnorC18/Python-Authentication-Library/wiki/Examples#functions)
++ [Usage](https://github.com/ConnorC18/Python-Authentication-Library/wiki/Examples#usage)
 ## Functions
 ###### Load Library
 ```
