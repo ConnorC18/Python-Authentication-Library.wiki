@@ -49,3 +49,31 @@ switcher = {
 }
 print(switcher.get(out, "Unknown Error!"))
 ```
+###### Check if user is logged in
+```PYTHON
+if (checkLoggedIn()):
+    print("Loading Account Page")
+else:
+    print("Error user is not logged in")
+```
+###### Check if password reset worked
+```PYTHON
+out = passwordReset()
+switcher = {
+    "wrongsecurityquestionanswer": "Error: Incorrect Security Question Answer.",
+    "noemail": "Error: No Account in that email."    
+}
+print(switcher.get(out, "Unknown Error!"))
+```
+###### Get session information
+```PYTHON
+print("Username = ",sessionInfo["username"])
+```
+###### Check if logout worked
+``` PYTHON
+out = logout()
+if (out != True):
+    print("User has logged out")
+else:
+    print("Error: No logged in user")
+```
