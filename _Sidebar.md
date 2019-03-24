@@ -1,4 +1,8 @@
 + [Home](https://github.com/ConnorC18/Python-Authentication-Library/wiki/)
 + [Setup](https://github.com/ConnorC18/Python-Authentication-Library/wiki/Setup)
++ + [Prerequisites](https://github.com/ConnorC18/Python-Authentication-Library/wiki/Setup#prerequisites)
++ + [Installing](https://github.com/ConnorC18/Python-Authentication-Library/wiki/Setup#installing)
 + [Examples](https://github.com/ConnorC18/Python-Authentication-Library/wiki/Examples)
++ + [Functions](https://github.com/ConnorC18/Python-Authentication-Library/wiki/Examples#functions)
++ + [Usage](https://github.com/ConnorC18/Python-Authentication-Library/wiki/Examples#usage)
 + [Troubleshooting](https://github.com/ConnorC18/Python-Authentication-Library/wiki/Troubleshooting)
